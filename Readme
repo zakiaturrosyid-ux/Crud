@@ -1,0 +1,13 @@
+CRUD itu singkatan dari Create, Read, Update, dan Delete. Empat hal ini adalah operasi paling dasar waktu kita mengelola data di database. CRUD penting dipakai waktu bikin aplikasi database karena beberapa alasan.
+
+Pertama, hampir semua aplikasi sebenarnya kerjanya cuma empat itu: nambah data, nampilin data, ngubah data, dan ngehapus data. Entah itu aplikasi perpustakaan, toko online, atau sistem sekolah, polanya sama. Jadi kalau CRUD-nya sudah jalan, fungsi utama aplikasinya sudah bisa dipakai.
+
+Kedua, CRUD bikin data tetap rapi dan akurat. Kalau ada data yang salah ketik, kita bisa langsung memperbaikinya lewat Update. Kalau ada data yang sudah tidak dipakai, kita bisa menghapusnya lewat Delete. Tanpa dua fungsi itu, data lama dan data salah bakal numpuk dan bikin informasi jadi tidak jelas.
+
+Ketiga, CRUD memudahkan pengguna. Orang yang memakai aplikasi tidak perlu paham query SQL. Mereka tinggal pakai form dan tombol seperti tambah, edit, dan hapus.
+
+Keempat, CRUD bikin kode lebih terstruktur. Karena polanya sudah jelas, programmer lebih gampang menyusun kodenya, dan framework seperti Laravel juga sudah menyediakan fitur untuk membuat CRUD dengan cepat.
+
+Contohnya di database perpustakaan yang kamu kerjakan: Create dipakai waktu menambah anggota baru, Read waktu melihat daftar anggota, Update waktu mengubah alamat atau nomor telepon anggota, dan Delete waktu menghapus anggota yang sudah tidak aktif.
+
+Jadi, CRUD itu fondasi dari aplikasi database, karena lewat CRUD data bisa dikelola dengan lengkap dan gampang dipakai.
